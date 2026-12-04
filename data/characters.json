@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "notes": "The first twelve historical entries were reconstructed and rewritten on 2026-08-27 to match the current editorial rules. Their introduced_date values follow the original daily run sequence from 2026-08-15 through 2026-08-26. Future runs should append one record only after the corresponding entry file is written successfully.",
   "characters": [
     {"canonical_name":"Behemoth","aliases":["贝格莫特","别格莫特","Бегемот"],"work":"The Master and Margarita","work_zh":"《大师和玛格丽特》","author":"Mikhail Bulgakov","language":"俄语","form":"小说","coat":["黑"],"sex":"公","introduced_date":"2026-08-15","entry_path":"entries/2026-08-15-behemoth.md","source":"rewritten_historical_backfill"},
@@ -113,6 +113,7 @@
     {"canonical_name":"Jane","aliases":["简","Jane (Catwings)","小黑飞猫简"],"work":"Catwings; Jane on Her Own","work_zh":"《长翅膀的猫》；《Jane on Her Own》","author":"Ursula K. Le Guin","language":"英语","form":"小说","coat":["黑"],"sex":"母","introduced_date":"2026-11-30","entry_path":"entries/2026-11-30-jane-catwings.md","source":"scheduled_run"},
     {"canonical_name":"Pitschi","aliases":["皮皮","小猫皮皮","こねこのぴっち"],"work":"Pitschi","work_zh":"《小猫皮皮》","author":"Hans Fischer","language":"德语","form":"绘本","coat":["黑","白"],"sex":"未提及","introduced_date":"2026-12-01","entry_path":"entries/2026-12-01-pitschi.md","source":"scheduled_run"},
     {"canonical_name":"Rodilardus","aliases":["Rodilard"],"work":"Conseil tenu par les rats","work_zh":"《老鼠开会》","author":"Jean de La Fontaine","language":"法语","form":"寓言","coat":[],"sex":"公","introduced_date":"2026-12-02","entry_path":"entries/2026-12-02-rodilardus.md","source":"scheduled_run"},
-    {"canonical_name":"Bob","aliases":["鲍勃","Street Cat Bob"],"work":"A Street Cat Named Bob","work_zh":"《一只名叫鲍勃的流浪猫》","author":"James Bowen","language":"英语","form":"回忆录","coat":["橘","虎斑"],"sex":"公","introduced_date":"2026-12-03","entry_path":"entries/2026-12-03-bob.md","source":"scheduled_run"}
+    {"canonical_name":"Bob","aliases":["鲍勃","Street Cat Bob"],"work":"A Street Cat Named Bob","work_zh":"《一只名叫鲍勃的流浪猫》","author":"James Bowen","language":"英语","form":"回忆录","coat":["橘","虎斑"],"sex":"公","introduced_date":"2026-12-03","entry_path":"entries/2026-12-03-bob.md","source":"scheduled_run"},
+    {"canonical_name":"Chester","aliases":[],"work":"Chester; Chester’s Masterpiece","work_zh":"《Chester》；《Chester’s Masterpiece》","author":"Mélanie Watt","language":"英语","form":"绘本","coat":["三花"],"sex":"公","introduced_date":"2026-12-04","entry_path":"entries/2026-12-04-chester.md","source":"scheduled_run"}
   ]
 }
