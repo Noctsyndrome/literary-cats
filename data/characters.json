@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "notes": "The first twelve historical entries were reconstructed and rewritten on 2026-08-27 to match the current editorial rules. Their introduced_date values follow the original daily run sequence from 2026-08-15 through 2026-08-26. Future runs should append one record only after the corresponding entry file is written successfully.",
   "characters": [
     {"canonical_name":"Behemoth","aliases":["贝格莫特","别格莫特","Бегемот"],"work":"The Master and Margarita","work_zh":"《大师和玛格丽特》","author":"Mikhail Bulgakov","language":"俄语","form":"小说","coat":["黑"],"sex":"公","introduced_date":"2026-08-15","entry_path":"entries/2026-08-15-behemoth.md","source":"rewritten_historical_backfill"},
@@ -117,6 +117,7 @@
     {"canonical_name":"Chester","aliases":[],"work":"Chester; Chester’s Masterpiece","work_zh":"《Chester》；《Chester’s Masterpiece》","author":"Mélanie Watt","language":"英语","form":"绘本","coat":["三花"],"sex":"公","introduced_date":"2026-12-04","entry_path":"entries/2026-12-04-chester.md","source":"scheduled_run"},
     {"canonical_name":"たま","aliases":["Tama","圆圆","たまおじさん"],"work":"にゃーご","work_zh":"《喵呜》","author":"Tatsuya Miyanishi","language":"日语","form":"绘本","coat":["虎斑"],"sex":"公","introduced_date":"2026-12-05","entry_path":"entries/2026-12-05-tama-nyago.md","source":"scheduled_run"},
     {"canonical_name":"François","aliases":["Francois","弗朗索瓦"],"work":"Thérèse Raquin","work_zh":"《黛莱丝·拉甘》","author":"Émile Zola","language":"法语","form":"小说","coat":["虎斑"],"sex":"公","introduced_date":"2026-12-06","entry_path":"entries/2026-12-06-francois.md","source":"scheduled_run"},
-    {"canonical_name":"Hiddigeigei","aliases":["Kater Hiddigeigei"],"work":"Der Trompeter von Säkkingen","work_zh":"《Der Trompeter von Säkkingen》","author":"Joseph Victor von Scheffel","language":"德语","form":"诗歌","coat":["黑"],"sex":"公","introduced_date":"2026-12-07","entry_path":"entries/2026-12-07-hiddigeigei.md","source":"scheduled_run"}
+    {"canonical_name":"Hiddigeigei","aliases":["Kater Hiddigeigei"],"work":"Der Trompeter von Säkkingen","work_zh":"《Der Trompeter von Säkkingen》","author":"Joseph Victor von Scheffel","language":"德语","form":"诗歌","coat":["黑"],"sex":"公","introduced_date":"2026-12-07","entry_path":"entries/2026-12-07-hiddigeigei.md","source":"scheduled_run"},
+    {"canonical_name":"Dewey","aliases":["杜威","Dewey Readmore Books","杜威·乐读·布克斯"],"work":"Dewey: The Small-Town Library Cat Who Touched the World","work_zh":"《小猫杜威》","author":"Vicki Myron with Bret Witter","language":"英语","form":"回忆录","coat":["橘"],"sex":"公","introduced_date":"2026-12-08","entry_path":"entries/2026-12-08-dewey.md","source":"scheduled_run"}
   ]
 }
