@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "notes": "The first twelve historical entries were reconstructed and rewritten on 2026-08-27 to match the current editorial rules. Their introduced_date values follow the original daily run sequence from 2026-08-15 through 2026-08-26. Future runs should append one record only after the corresponding entry file is written successfully.",
   "characters": [
     {"canonical_name":"Behemoth","aliases":["贝格莫特","别格莫特","Бегемот"],"work":"The Master and Margarita","work_zh":"《大师和玛格丽特》","author":"Mikhail Bulgakov","language":"俄语","form":"小说","coat":["黑"],"sex":"公","introduced_date":"2026-08-15","entry_path":"entries/2026-08-15-behemoth.md","source":"rewritten_historical_backfill"},
@@ -121,6 +121,7 @@
     {"canonical_name":"Dewey","aliases":["杜威","Dewey Readmore Books","杜威·乐读·布克斯"],"work":"Dewey: The Small-Town Library Cat Who Touched the World","work_zh":"《小猫杜威》","author":"Vicki Myron with Bret Witter","language":"英语","form":"回忆录","coat":["橘"],"sex":"公","introduced_date":"2026-12-08","entry_path":"entries/2026-12-08-dewey.md","source":"scheduled_run"},
     {"canonical_name":"Modroočko","aliases":["Modroocko","Kocourek Modroočko","Kater Schnurr"],"work":"Z deníku kocoura Modroočka","work_zh":"《Z deníku kocoura Modroočka》","author":"Josef Kolář","language":"捷克语","form":"童话","coat":[],"sex":"公","introduced_date":"2026-12-09","entry_path":"entries/2026-12-09-modroocko.md","source":"scheduled_run"},
     {"canonical_name":"Tom Tildrum","aliases":["Tommy Tildrum","Old Tom"],"work":"The King o’ the Cats (More English Fairy Tales)","work_zh":"《猫王》（《More English Fairy Tales》）","author":"English folk tradition; Joseph Jacobs (reteller)","language":"英语","form":"民间故事","coat":["黑","白胸"],"sex":"公","introduced_date":"2026-12-10","entry_path":"entries/2026-12-10-tom-tildrum.md","source":"scheduled_run"},
-    {"canonical_name":"Кот-ворюга","aliases":["Ворюга","Милиционер","Kot-voryuga","The Thief Cat","《贼猫当警察》里的橘猫"],"work":"Кот-ворюга (Летние дни)","work_zh":"贼猫当警察","author":"Константин Паустовский","language":"俄语","form":"小说","coat":["橘","白腹"],"sex":"公","introduced_date":"2026-12-11","entry_path":"entries/2026-12-11-kot-voryuga.md","source":"scheduled_run"}
+    {"canonical_name":"Кот-ворюга","aliases":["Ворюга","Милиционер","Kot-voryuga","The Thief Cat","《贼猫当警察》里的橘猫"],"work":"Кот-ворюга (Летние дни)","work_zh":"贼猫当警察","author":"Константин Паустовский","language":"俄语","form":"小说","coat":["橘","白腹"],"sex":"公","introduced_date":"2026-12-11","entry_path":"entries/2026-12-11-kot-voryuga.md","source":"scheduled_run"},
+    {"canonical_name":"Pickles","aliases":["Pickles the Fire Cat","Fire Cat"],"work":"The Fire Cat","work_zh":"《消防猫》","author":"Esther Averill","language":"英语","form":"绘本","coat":["黄","黑斑"],"sex":"公","introduced_date":"2026-12-12","entry_path":"entries/2026-12-12-pickles.md","source":"scheduled_run"}
   ]
 }
