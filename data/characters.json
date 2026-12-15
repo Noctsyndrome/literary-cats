@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "notes": "The first twelve historical entries were reconstructed and rewritten on 2026-08-27 to match the current editorial rules. Their introduced_date values follow the original daily run sequence from 2026-08-15 through 2026-08-26. Future runs should append one record only after the corresponding entry file is written successfully.",
   "characters": [
     {"canonical_name":"Behemoth","aliases":["贝格莫特","别格莫特","Бегемот"],"work":"The Master and Margarita","work_zh":"《大师和玛格丽特》","author":"Mikhail Bulgakov","language":"俄语","form":"小说","coat":["黑"],"sex":"公","introduced_date":"2026-08-15","entry_path":"entries/2026-08-15-behemoth.md","source":"rewritten_historical_backfill"},
@@ -124,6 +124,7 @@
     {"canonical_name":"Кот-ворюга","aliases":["Ворюга","Милиционер","Kot-voryuga","The Thief Cat","《贼猫当警察》里的橘猫"],"work":"Кот-ворюга (Летние дни)","work_zh":"贼猫当警察","author":"Константин Паустовский","language":"俄语","form":"小说","coat":["橘","白腹"],"sex":"公","introduced_date":"2026-12-11","entry_path":"entries/2026-12-11-kot-voryuga.md","source":"scheduled_run"},
     {"canonical_name":"Pickles","aliases":["Pickles the Fire Cat","Fire Cat"],"work":"The Fire Cat","work_zh":"《消防猫》","author":"Esther Averill","language":"英语","form":"绘本","coat":["黄","黑斑"],"sex":"公","introduced_date":"2026-12-12","entry_path":"entries/2026-12-12-pickles.md","source":"scheduled_run"},
     {"canonical_name":"Maurizio di Mauro","aliases":["Maurizio","Moritz","莫里齐奥"],"work":"Der satanarchäolügenialkohöllische Wunschpunsch","work_zh":"《愿望潘趣酒》","author":"Michael Ende","language":"德语","form":"小说","coat":[],"sex":"公","introduced_date":"2026-12-13","entry_path":"entries/2026-12-13-maurizio-di-mauro.md","source":"scheduled_run"},
-    {"canonical_name":"Moumoutte Blanche","aliases":["Madame Moumoutte Blanche","Moumoute Blanche","Pussy White"],"work":"Vies de deux chattes (Le Livre de la pitié et de la mort)","work_zh":"《Vies de deux chattes》","author":"Pierre Loti","language":"法语","form":"随笔","coat":["白","黑斑"],"sex":"母","introduced_date":"2026-12-14","entry_path":"entries/2026-12-14-moumoutte-blanche.md","source":"scheduled_run"}
+    {"canonical_name":"Moumoutte Blanche","aliases":["Madame Moumoutte Blanche","Moumoute Blanche","Pussy White"],"work":"Vies de deux chattes (Le Livre de la pitié et de la mort)","work_zh":"《Vies de deux chattes》","author":"Pierre Loti","language":"法语","form":"随笔","coat":["白","黑斑"],"sex":"母","introduced_date":"2026-12-14","entry_path":"entries/2026-12-14-moumoutte-blanche.md","source":"scheduled_run"},
+    {"canonical_name":"Ippaiattena","aliases":["イッパイアッテナ","Ippai Attena","可多乐","可多樂"],"work":"ルドルフとイッパイアッテナ; おれのなまえはイッパイアッテナ","work_zh":"《鲁道夫和可多乐》；《おれのなまえはイッパイアッテナ》","author":"Hiroshi Saito","language":"日语","form":"小说","coat":["棕","虎斑"],"sex":"公","introduced_date":"2026-12-15","entry_path":"entries/2026-12-15-ippaiattena.md","source":"scheduled_run"}
   ]
 }
