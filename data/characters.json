@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "notes": "The first twelve historical entries were reconstructed and rewritten on 2026-08-27 to match the current editorial rules. Their introduced_date values follow the original daily run sequence from 2026-08-15 through 2026-08-26. Future runs should append one record only after the corresponding entry file is written successfully.",
   "characters": [
     {"canonical_name":"Behemoth","aliases":["贝格莫特","别格莫特","Бегемот"],"work":"The Master and Margarita","work_zh":"《大师和玛格丽特》","author":"Mikhail Bulgakov","language":"俄语","form":"小说","coat":["黑"],"sex":"公","introduced_date":"2026-08-15","entry_path":"entries/2026-08-15-behemoth.md","source":"rewritten_historical_backfill"},
@@ -129,6 +129,7 @@
     {"canonical_name":"Trim","aliases":["Trim the Cat"],"work":"A Biographical Tribute to the Memory of Trim","work_zh":"《A Biographical Tribute to the Memory of Trim》","author":"Matthew Flinders","language":"英语","form":"随笔","coat":["黑","白爪","白胸"],"sex":"公","introduced_date":"2026-12-16","entry_path":"entries/2026-12-16-trim.md","source":"scheduled_run"},
     {"canonical_name":"Mr. Wuffles","aliases":["Mr Wuffles","Mr. Wuffles!","松饼先生","鬆餅先生"],"work":"Mr. Wuffles!","work_zh":"《松饼先生！》","author":"David Wiesner","language":"英语","form":"绘本","coat":["黑","白"],"sex":"公","introduced_date":"2026-12-17","entry_path":"entries/2026-12-17-mr-wuffles.md","source":"scheduled_run"},
     {"canonical_name":"Le Chat (Le Chat et le Renard)","aliases":["《猫和狐狸》中的猫","The Cat (The Cat and the Fox)"],"work":"Le Chat et le Renard","work_zh":"《猫和狐狸》","author":"Jean de La Fontaine","language":"法语","form":"寓言","coat":[],"sex":"未提及","introduced_date":"2026-12-20","entry_path":"entries/2026-12-20-chat-et-renard.md","source":"scheduled_run"},
-    {"canonical_name":"Mogget","aliases":["Yrael","Moregrim"],"work":"Sabriel (The Old Kingdom)","work_zh":"《萨布莉尔》","author":"Garth Nix","language":"英语","form":"小说","coat":["白"],"sex":"公","introduced_date":"2026-12-21","entry_path":"entries/2026-12-21-mogget.md","source":"scheduled_run"}
+    {"canonical_name":"Mogget","aliases":["Yrael","Moregrim"],"work":"Sabriel (The Old Kingdom)","work_zh":"《萨布莉尔》","author":"Garth Nix","language":"英语","form":"小说","coat":["白"],"sex":"公","introduced_date":"2026-12-21","entry_path":"entries/2026-12-21-mogget.md","source":"scheduled_run"},
+    {"canonical_name":"Kiki-la-Doucette","aliases":["Kiki la Doucette","Kiki"],"work":"Dialogues de bêtes; Douze dialogues de bêtes","work_zh":"《Dialogues de bêtes》","author":"Colette","language":"法语","form":"对话集","coat":["虎斑"],"sex":"公","introduced_date":"2026-12-22","entry_path":"entries/2026-12-22-kiki-la-doucette.md","source":"scheduled_run"}
   ]
 }
