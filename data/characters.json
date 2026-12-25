@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "notes": "The first twelve historical entries were reconstructed and rewritten on 2026-08-27 to match the current editorial rules. Their introduced_date values follow the original daily run sequence from 2026-08-15 through 2026-08-26. Future runs should append one record only after the corresponding entry file is written successfully.",
   "characters": [
     {"canonical_name":"Behemoth","aliases":["贝格莫特","别格莫特","Бегемот"],"work":"The Master and Margarita","work_zh":"《大师和玛格丽特》","author":"Mikhail Bulgakov","language":"俄语","form":"小说","coat":["黑"],"sex":"公","introduced_date":"2026-08-15","entry_path":"entries/2026-08-15-behemoth.md","source":"rewritten_historical_backfill"},
@@ -132,6 +132,7 @@
     {"canonical_name":"Mogget","aliases":["Yrael","Moregrim"],"work":"Sabriel (The Old Kingdom)","work_zh":"《萨布莉尔》","author":"Garth Nix","language":"英语","form":"小说","coat":["白"],"sex":"公","introduced_date":"2026-12-21","entry_path":"entries/2026-12-21-mogget.md","source":"scheduled_run"},
     {"canonical_name":"Kiki-la-Doucette","aliases":["Kiki la Doucette","Kiki"],"work":"Dialogues de bêtes; Douze dialogues de bêtes","work_zh":"《Dialogues de bêtes》","author":"Colette","language":"法语","form":"对话集","coat":["虎斑"],"sex":"公","introduced_date":"2026-12-22","entry_path":"entries/2026-12-22-kiki-la-doucette.md","source":"scheduled_run"},
     {"canonical_name":"Sampson","aliases":["Sampson the Church Cat","Sampson the Cat"],"work":"The Church Mouse; The Church Mice series","work_zh":"《教堂老鼠》；“圣堂老鼠”系列","author":"Graham Oakley","language":"英语","form":"绘本","coat":["橘","虎斑","白"],"sex":"公","introduced_date":"2026-12-23","entry_path":"entries/2026-12-23-sampson.md","source":"scheduled_run"},
-    {"canonical_name":"Jólakötturinn","aliases":["Jólaköttur","Yule Cat","Christmas Cat","圣诞猫","耶诞猫"],"work":"Jólakötturinn (Jólin koma)","work_zh":"《Jólakötturinn》（收入《Jólin koma》）","author":"Jóhannes úr Kötlum","language":"冰岛语","form":"诗歌","coat":[],"sex":"未提及","introduced_date":"2026-12-24","entry_path":"entries/2026-12-24-jolakotturinn.md","source":"scheduled_run"}
+    {"canonical_name":"Jólakötturinn","aliases":["Jólaköttur","Yule Cat","Christmas Cat","圣诞猫","耶诞猫"],"work":"Jólakötturinn (Jólin koma)","work_zh":"《Jólakötturinn》（收入《Jólin koma》）","author":"Jóhannes úr Kötlum","language":"冰岛语","form":"诗歌","coat":[],"sex":"未提及","introduced_date":"2026-12-24","entry_path":"entries/2026-12-24-jolakotturinn.md","source":"scheduled_run"},
+    {"canonical_name":"Гав","aliases":["Gav","Котёнок Гав","Kotenok Gav"],"work":"Котёнок по имени Гав","work_zh":"《Котёнок по имени Гав》","author":"Григорий Остер","language":"俄语","form":"童话","coat":["橘"],"sex":"公","introduced_date":"2026-12-25","entry_path":"entries/2026-12-25-gav.md","source":"scheduled_run"}
   ]
 }
