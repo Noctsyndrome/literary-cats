@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "notes": "The first twelve historical entries were reconstructed and rewritten on 2026-08-27 to match the current editorial rules. Their introduced_date values follow the original daily run sequence from 2026-08-15 through 2026-08-26. Future runs should append one record only after the corresponding entry file is written successfully.",
   "characters": [
     {"canonical_name":"Behemoth","aliases":["贝格莫特","别格莫特","Бегемот"],"work":"The Master and Margarita","work_zh":"《大师和玛格丽特》","author":"Mikhail Bulgakov","language":"俄语","form":"小说","coat":["黑"],"sex":"公","introduced_date":"2026-08-15","entry_path":"entries/2026-08-15-behemoth.md","source":"rewritten_historical_backfill"},
@@ -138,6 +138,7 @@
     {"canonical_name":"La Chatte (La Chatte métamorphosée en femme)","aliases":["《变成女人的母猫》里的母猫","变成女人的母猫","The Cat (The Cat Transformed into a Woman)"],"work":"La Chatte métamorphosée en femme","work_zh":"《变成女人的母猫》","author":"Jean de La Fontaine","language":"法语","form":"寓言","coat":[],"sex":"母","introduced_date":"2026-12-27","entry_path":"entries/2026-12-27-chatte-metamorphosee.md","source":"scheduled_run"},
     {"canonical_name":"Calico Cat","aliases":["The Calico Cat","印花布猫"],"work":"The Duel (Love-Songs of Childhood)","work_zh":"《The Duel》（《Love-Songs of Childhood》）","author":"Eugene Field","language":"英语","form":"诗歌","coat":[],"sex":"未提及","introduced_date":"2026-12-28","entry_path":"entries/2026-12-28-calico-cat.md","source":"scheduled_run"},
     {"canonical_name":"Kočička","aliases":["Kocicka","Kočička (Povídání o pejskovi a kočičce)","《小狗小猫的故事》里的小猫"],"work":"Povídání o pejskovi a kočičce","work_zh":"《小狗小猫的故事》","author":"Josef Čapek","language":"捷克语","form":"童话","coat":[],"sex":"母","introduced_date":"2026-12-29","entry_path":"entries/2026-12-29-kocicka.md","source":"scheduled_run"},
-    {"canonical_name":"Hodge","aliases":["Hodge the Cat","Dr Johnson’s cat Hodge"],"work":"Life of Samuel Johnson","work_zh":"《约翰逊传》","author":"James Boswell","language":"英语","form":"传记","coat":[],"sex":"公","introduced_date":"2026-12-30","entry_path":"entries/2026-12-30-hodge.md","source":"scheduled_run"}
+    {"canonical_name":"Hodge","aliases":["Hodge the Cat","Dr Johnson’s cat Hodge"],"work":"Life of Samuel Johnson","work_zh":"《约翰逊传》","author":"James Boswell","language":"英语","form":"传记","coat":[],"sex":"公","introduced_date":"2026-12-30","entry_path":"entries/2026-12-30-hodge.md","source":"scheduled_run"},
+    {"canonical_name":"Dikkie Dik","aliases":["嘟嘟喵","Tummy Tom","迪奇胖猫","迪奇胖貓"],"work":"Dikkie Dik","work_zh":"《Dikkie Dik》","author":"Jet Boeke","language":"荷兰语","form":"绘本","coat":["橘","虎斑"],"sex":"公","introduced_date":"2026-12-31","entry_path":"entries/2026-12-31-dikkie-dik.md","source":"scheduled_run"}
   ]
 }
